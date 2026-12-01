@@ -1,0 +1,8 @@
+# Local notes and measurements, kept outside the guide
+.future/
+# Your own settings (grant, Hugging Face token), see .env.example
+.env
+# IDE project files
+.idea/
+# Id of the server job started from this folder
+.job-*
